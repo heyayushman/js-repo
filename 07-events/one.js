@@ -23,13 +23,13 @@
 //? stopImmediatePropagation() = Don't go to the parent, and don't execute any more listeners here.
 
 
-// document.querySelector('#images').addEventListener('click', (e) => {
-//     console.log("clicked inside ul");
-// }, false);
-// document.querySelector('#img1').addEventListener('click', (e) => {
-//     console.log("clicked image one");
-//     e.stopImmediatePropagation();
-// }, false);
+document.querySelector('#images').addEventListener('click', (e) => {
+    console.log("clicked inside ul");
+}, false);
+document.querySelector('#img1').addEventListener('click', (e) => {
+    console.log("clicked image one");
+    e.stopImmediatePropagation();
+}, false);
 
 
 
