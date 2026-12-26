@@ -15,3 +15,12 @@ const addText = document.createTextNode("JavaScript");
 div.appendChild(addText)
 
 document.body.appendChild(div);
+
+const p = document.createElement('p')
+p.innerText = "Welcome to JavaScript"
+// const para = document.createTextNode("Welcome to JavaScript")
+// p.appendChild(para)
+// div.appendChild(p)
+document.body.appendChild(p)
+p.setAttribute("class", "para")
+console.log(p)

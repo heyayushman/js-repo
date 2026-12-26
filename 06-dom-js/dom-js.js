@@ -8,18 +8,26 @@
 const title = document.getElementById("title");
 const heading = document.getElementsByClassName("heading");
 
-const myUL = document.querySelector('ul');
-const listItems = myUL.querySelectorAll('li');
 
-title.style.color = "violet";
+
+title.style.color = "yellow";
+title.style.backgroundColor = "red"
 
 
 const tempList = document.querySelectorAll('li');
 
 
+
+
 const tempClassList = document.getElementsByClassName('list-item');
+
+const myUL = document.querySelector('ul');
+const listItems = myUL.querySelectorAll('li');
 const myConvertedList = Array.from(tempClassList);
 
 myConvertedList.forEach((li) => {
-    li.style.color = 'cyan';
+    li.style.color = 'orange';
 })
+
+const firstLi = document.querySelector('li:first-child')
+firstLi.style.color = 'red'

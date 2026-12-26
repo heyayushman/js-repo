@@ -1,6 +1,7 @@
 function addLanguage(langName){
     const li = document.createElement('li');
     li.innerHTML = `${langName}`;
+    li.setAttribute("class", "list-item")
 
     document.querySelector('.language').appendChild(li);
 }
@@ -25,7 +26,7 @@ addOptimizeLanguage("Go Lang");
 const secondLang = document.querySelector("li:nth-child(2)");
 
 console.log(secondLang)
-// secLang.innerHTML = 'Zepto';
+// secondLang.innerHTML = 'Zepto';
 
 
 const newLi = document.createElement('li');
